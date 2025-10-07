@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nome da Empresa — Síndico Profissional & Consultoria Imobiliária</title>
+  <meta name="description" content="Síndico profissional e consultoria imobiliária — gestão condominial, administração, assessoria técnica e consultoria para locação e compra/venda." />
+  <style>
+    body{font-family:Arial,Helvetica,sans-serif;margin:0;color:#222}
+    header{background:#0a4a6f;color:white;padding:20px 16px}
+    header h1{margin:0;font-size:20px}
+    nav{margin-top:8px}
+    nav a{color:white;text-decoration:none;margin-right:12px;font-size:14px}
+    .container{max-width:1000px;margin:24px auto;padding:0 16px}
+    .hero{display:flex;flex-direction:column;gap:10px}
+    .hero h2{margin:0;font-size:28px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:18px}
+    .card{border:1px solid #e0e0e0;padding:14px;border-radius:6px;background:#fff}
+    footer{border-top:1px solid #eee;margin-top:30px;padding:18px;color:#555}
+    .contact a{display:inline-block;margin-right:12px;text-decoration:none;color:#0a4a6f}
+    @media(min-width:800px){ .hero{flex-direction:row;justify-content:space-between;align-items:center} }
+  </style>
+</head>
+<body>
+  <header>
+<div class="container">
+      <h1>Nome da Empresa</h1>
+      <nav>
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+ </div>
+      <div class="card">
+        <strong>Atendimento</strong>
+        <p>Orçamentos e visitas técnicas. Atuação em [cidade/estado].</p>
+      </div>
+    </section>
+
+    <section id="servicos">
+      <h3>Serviços</h3>
+      <div class="grid">
+        <div class="card"><strong>Síndico Profissional</strong><p>Administração completa, prestação de contas, reuniões e gestão de fornecedores.</p></div>
+        <div class="card"><strong>Administração Condominial</strong><p>Controle financeiro, contratos, manutenção preventiva e emergencial.</p></div>
+        <div class="card"><strong>Consultoria Imobiliária</strong><p>Avaliação de imóveis, due diligence, suporte em compra e locação.</p></div>
+        <div class="card"><strong>Assessoria Jurídica</strong><p>Coordenação com advogados para cobranças, convenções e regulamentos.</p></div>
+      </div>
+    </section>
+
+    <section id="sobre" style="margin-top:18px">
+      <h3>Sobre nós</h3>
+      <p>Profissional com X anos de experiência em gestão condominial e intermediação imobiliária. Nosso foco é transparência, eficiência e reduzir custos sem perder qualidade.</p>
+    </section>
+    <section id="contato" style="margin-top:18px">
+      <h3>Contato</h3>
+
+      <!-- Formulário simples (opcional). Troque action se usar Formspree ou Netlify Forms -->
+      <form action="mailto:contato@seudominio.com.br" method="post" enctype="text/plain" style="max-width:520px">
+        <div style="margin-bottom:8px"><label>Nome<br><input name="nome" required style="width:100%;padding:8px"></label></div>
+        <div style="margin-bottom:8px"><label>E-mail ou WhatsApp<br><input name="contato" required style="width:100%;padding:8px"></label></div>
+        <div style="margin-bottom:8px"><label>Mensagem<br><textarea name="mensagem" rows="5" style="width:100%;padding:8px"></textarea></label></div>
+        <div><button type="submit" style="padding:10px 14px;background:#0a4a6f;color:white;border:none;border-radius:4px">Enviar</button></div>
+      </form>
+
+      <div class="contact" style="margin-top:14px">
+        <p>Telefone/WhatsApp: <a href="https://wa.me/55SEUNUMERO" target="_blank">+55 (XX) 9XXXX-XXXX</a></p>
+        <p>E-mail: <a href="mailto:contato@seudominio.com.br">contato@seudominio.com.br</a></p>
+      </div>
+    </section>
+  </main>
+<footer>
+    <div class="container">
+      © <span id="ano"></span> Nome da Empresa — Síndico Profissional. Todos os direitos reservados.
+    </div>
+  </footer>
+
+  <script>document.getElementById('ano').textContent=new Date().getFullYear();</script>
+</body>
+</html>
